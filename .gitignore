@@ -1,0 +1,6 @@
+node_modules/
+.env*
+*keypair*.json
+transcripts*.tar.gz
+core*
+out/
